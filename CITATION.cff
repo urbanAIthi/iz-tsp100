@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software or the dataset, please cite the dataset."
+title: "IZ-TSP100: code for the dataset of traffic-signal control with bus priority at 100 IntersectionZoo intersections"
+authors:
+  - family-names: "Adam"
+    given-names: "Philip-Roman"
+    affiliation: "Technische Hochschule Ingolstadt"
+  - family-names: "Horn"
+    given-names: "Alexander"
+    affiliation: "Technische Hochschule Ingolstadt"
+  - family-names: "Gowda"
+    given-names: "Manas"
+    affiliation: "Arizona State University"
+  - family-names: "Schmidtner"
+    given-names: "Stefanie"
+    affiliation: "Technische Hochschule Ingolstadt"
+license: "AGPL-3.0-or-later"
+repository-code: "https://github.com/urbanAIthi/iz-tsp100"
+version: "1.0.0"
+date-released: "2026-12-16"
+preferred-citation:
+  type: data
+  title: "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections"
+  authors:
+    - family-names: "Adam"
+      given-names: "Philip-Roman"
+    - family-names: "Horn"
+      given-names: "Alexander"
+    - family-names: "Gowda"
+      given-names: "Manas"
+    - family-names: "Schmidtner"
+      given-names: "Stefanie"
+  publisher:
+    name: "Zenodo"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25012857"
+  url: "https://doi.org/10.5281/zenodo.25012857"
+  year: 2026
+references:
+  - type: article
+    title: "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections"
+    authors:
+      - family-names: "Adam"
+        given-names: "Philip-Roman"
+      - family-names: "Horn"
+        given-names: "Alexander"
+      - family-names: "Gowda"
+        given-names: "Manas"
+      - family-names: "Schmidtner"
+        given-names: "Stefanie"
+    year: 2026
+    doi: "10.48550/arXiv.XXXX.XXXXX"
+    notes: "Dataset paper; arXiv identifier follows."

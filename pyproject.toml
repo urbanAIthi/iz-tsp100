@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iztsp"
+version = "1.0.0"
+description = "Load, check and rebuild the IZ-TSP100 dataset of traffic-signal control with bus priority."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+authors = [
+  { name = "Philip-Roman Adam" },
+  { name = "Alexander Horn" },
+  { name = "Manas Gowda" },
+  { name = "Stefanie Schmidtner" },
+]
+dependencies = ["numpy>=1.26", "pandas>=2.2", "pyarrow>=15"]
+
+[project.urls]
+Dataset = "https://doi.org/10.5281/zenodo.25012857"
+Code = "https://github.com/urbanAIthi/iz-tsp100"
+
+[project.optional-dependencies]
+scenario = ["intersection-zoo", "eclipse-sumo==1.25.0"]
+convert = ["pyyaml>=6"]
+
+[dependency-groups]
+dev = ["pandas-stubs", "pyright>=1.1.400", "pytest>=8.3", "ruff>=0.11"]
+examples = ["torch>=2.2"]
+replay = ["morl-tsp", "intersection-zoo"]
+
+[tool.uv.sources]
+intersection-zoo = { path = "IntersectionZoo", editable = true }
+morl-tsp = { git = "https://github.com/urbanAIthi/morl-tsp", rev = "0f4001f92c14a180f24a8154b8a7b6004599a6b5" }
+
+[tool.setuptools]
+packages = ["iztsp", "iztsp.archive", "iztsp.dataset", "iztsp.learning"]
+
+[tool.setuptools.package-data]
+iztsp = ["scenario_hashes.csv"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["IntersectionZoo"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B007", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"iztsp/archive/columns.py" = ["E501"]
+
+[tool.pyright]
+include = ["iztsp", "scripts", "tests", "examples"]
+venvPath = "."
+venv = ".venv"
+typeCheckingMode = "standard"
+extraPaths = ["IntersectionZoo"]
+ignore = ["IntersectionZoo"]  # upstream IntersectionZoo code, checked by its own tests

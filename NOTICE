@@ -1,0 +1,32 @@
+IZ-TSP100 code
+
+Copyright (C) 2026 Philip-Roman Adam
+
+This repository is licensed under the GNU Affero General Public License, version 3 or (at your option) any later
+version (LICENSE), except where stated below.
+
+1. IntersectionZoo
+   The directory IntersectionZoo/ is IntersectionZoo (https://github.com/mit-wu-lab/IntersectionZoo, revision
+   912d102) with modifications, which are listed in IntersectionZoo/CHANGES.md. IntersectionZoo is
+   Copyright (c) 2024 Vindula Jayawardana, Baptiste Freydt, Ao Qu, Cameron Hickert, Zhongxia Yan, Cathy Wu
+   and licensed under the MIT License (IntersectionZoo/LICENSE, LICENSES/MIT-IntersectionZoo.txt). The upstream code
+   and resources remain under that licence; the modifications are licensed under AGPL-3.0-or-later.
+
+2. Intersection networks and count files
+   IntersectionZoo/dataset/ holds the SUMO network and the count file of intersections of the IntersectionZoo
+   dataset: the salt-lake-city folder as in the upstream repository, and the other intersections of IZ-TSP100 from
+   the IntersectionZoo download. IntersectionZoo states (paper, appendix "License details and accessibility"): "The
+   intersection datasets are also released under the MIT License. All data used for creating traffic scenarios are
+   based on publicly available open data." Its documentation names the sources: intersection topology and speed
+   limits from OpenStreetMap, vehicle inflows from Annual Average Daily Traffic data of city transportation
+   departments. OpenStreetMap data: (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0,
+   https://www.openstreetmap.org/copyright.
+
+3. IZ-TSP100 data
+   The dataset itself is not part of this repository. It is licensed under the Creative Commons Attribution 4.0
+   International licence (LICENSES/CC-BY-4.0.txt). iztsp/scenario_hashes.csv is an extract of its episode
+   table under the same licence.
+
+4. Eclipse SUMO
+   The code imports the Python packages of Eclipse SUMO (sumolib, traci; EPL-2.0 OR GPL-2.0-or-later) and runs the
+   SUMO simulator. No SUMO code is included.
